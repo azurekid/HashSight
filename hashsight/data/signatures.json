@@ -1062,7 +1062,8 @@
     },
     "10510": {
       "name": "PDF 1.3 - 1.6 (Acrobat 4 - 8) w/ RC4-40",
-      "category": "Office/Document"
+      "category": "Office/Document",
+      "john_format": "pdf"
     },
     "10600": {
       "name": "PDF 1.7 Level 3 (Acrobat 9)",
@@ -1421,7 +1422,8 @@
     },
     "14600": {
       "name": "LUKS v1 (legacy)",
-      "category": "Container/Volume"
+      "category": "Container/Volume",
+      "john_format": "luks"
     },
     "14700": {
       "name": "iTunes backup < 10.0",
@@ -1556,13 +1558,15 @@
       "name": "GPG (AES-128/AES-256 (SHA-1($pass)))",
       "category": "Catalog Fallback",
       "total_len_hint": 782,
-      "field_count_hint": 12
+      "field_count_hint": 12,
+      "john_format": "gpg"
     },
     "17020": {
       "name": "GPG (AES-128/AES-256 (SHA-512($pass)))",
       "category": "Catalog Fallback",
       "total_len_hint": 1426,
-      "field_count_hint": 12
+      "field_count_hint": 12,
+      "john_format": "gpg"
     },
     "17030": {
       "name": "GPG (AES-128/AES-256 (SHA-256($pass)))",
@@ -2615,7 +2619,8 @@
     },
     "31300": {
       "name": "MS SNTP",
-      "category": "Networking"
+      "category": "Networking",
+      "john_format": "timeroast"
     },
     "31400": {
       "name": "SecureCRT MasterPassphrase v2",
@@ -2825,7 +2830,8 @@
     },
     "34301": {
       "name": "KeePass AESKDF (KDBX v4)",
-      "category": "Password Manager"
+      "category": "Password Manager",
+      "john_format": "keepass"
     },
     "34400": {
       "name": "sha224(sha224($pass))",
@@ -2884,7 +2890,8 @@
     },
     "35600": {
       "name": "gost12512crypt [$gost12512hash$] (Unix)",
-      "category": "Raw Digest"
+      "category": "Raw Digest",
+      "john_format": "streebog512crypt"
     },
     "35700": {
       "name": "phpass(md5($pass))",
@@ -2939,6 +2946,194 @@
       "name": "md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)",
       "category": "OS/Unix Crypt",
       "john_format": "md5crypt"
+    },
+    "14300": {
+      "name": "3DES (2 key)",
+      "category": "Imported/Haiti"
+    },
+    "29514": {
+      "name": "LUKS v1 (SHA-1 + Blowfish)",
+      "category": "Imported/Haiti"
+    },
+    "29524": {
+      "name": "LUKS v1 (SHA-256 + Blowfish)",
+      "category": "Imported/Haiti"
+    },
+    "29534": {
+      "name": "LUKS v1 (SHA-512 + Blowfish)",
+      "category": "Imported/Haiti"
+    },
+    "35500": {
+      "name": "Wordpress bcrypt(hmac-sha384($pass))",
+      "category": "Imported/Haiti"
+    },
+    "36100": {
+      "name": "yescrypt",
+      "category": "Imported/Haiti"
+    },
+    "36200": {
+      "name": "gost-yescrypt",
+      "category": "Imported/Haiti"
+    },
+    "38200": {
+      "name": "Cisco-IOS $14$ (MD5 (Type 5) + scrypt, Convoluted)",
+      "category": "Imported/Haiti"
+    },
+    "39500": {
+      "name": "xxHash64",
+      "category": "Imported/Haiti"
+    },
+    "39600": {
+      "name": "xxHash32",
+      "category": "Imported/Haiti"
+    },
+    "40012": {
+      "name": "Cisco-ISE Hashed Password (SHA256)",
+      "category": "Imported/Haiti"
+    },
+    "40024": {
+      "name": "PBKDF2-HMAC-SHA256",
+      "category": "Imported/Haiti"
+    },
+    "40025": {
+      "name": "RedHat 389-DS LDAP (PBKDF2-HMAC-SHA256)",
+      "category": "Imported/Haiti"
+    },
+    "40026": {
+      "name": "PrestaShop",
+      "category": "Imported/Haiti"
+    },
+    "40031": {
+      "name": "PBKDF2-HMAC-MD5",
+      "category": "Imported/Haiti"
+    },
+    "40032": {
+      "name": "PBKDF2-HMAC-SHA1",
+      "category": "Imported/Haiti"
+    },
+    "40034": {
+      "name": "PBKDF2-HMAC-SHA512",
+      "category": "Imported/Haiti"
+    },
+    "40035": {
+      "name": "Apache Shiro 1 SHA-512",
+      "category": "Imported/Haiti"
+    },
+    "40040": {
+      "name": "Blockchain, My Wallet, Second Password (SHA256)",
+      "category": "Imported/Haiti"
+    },
+    "40041": {
+      "name": "QNX 7 /etc/shadow (SHA512)",
+      "category": "Imported/Haiti"
+    },
+    "40042": {
+      "name": "Python passlib (PBKDF2-HMAC-SHA512)",
+      "category": "Imported/Haiti"
+    },
+    "40043": {
+      "name": "Python passlib (PBKDF2-HMAC-SHA256)",
+      "category": "Imported/Haiti"
+    },
+    "40044": {
+      "name": "Python passlib (PBKDF2-HMAC-SHA1)",
+      "category": "Imported/Haiti"
+    },
+    "40047": {
+      "name": "sha256(sha256($pass.$salt))",
+      "category": "Imported/Haiti"
+    },
+    "40049": {
+      "name": "sha256($salt.sha256_raw($pass))",
+      "category": "Imported/Haiti"
+    },
+    "40050": {
+      "name": "Web2py (PBKDF2-HMAC-SHA512)",
+      "category": "Imported/Haiti"
+    },
+    "40051": {
+      "name": "Simpla CMS - md5($salt.$pass.md5($pass))",
+      "category": "Imported/Haiti"
+    },
+    "40053": {
+      "name": "MongoDB ServerKey SCRAM-SHA-256",
+      "category": "Imported/Haiti"
+    },
+    "40055": {
+      "name": "PostgreSQL SCRAM-SHA-256",
+      "category": "Imported/Haiti"
+    },
+    "40056": {
+      "name": "Flask Session Cookie ($salt.$salt.$pass)",
+      "category": "Imported/Haiti"
+    },
+    "40057": {
+      "name": "NetIQ SSPR (MD5)",
+      "category": "Imported/Haiti"
+    },
+    "40058": {
+      "name": "NetIQ SSPR (SHA1)",
+      "category": "Imported/Haiti"
+    },
+    "40059": {
+      "name": "NetIQ SSPR (SHA-1 with Salt)",
+      "category": "Imported/Haiti"
+    },
+    "40060": {
+      "name": "NetIQ SSPR (SHA-256 with Salt)",
+      "category": "Imported/Haiti"
+    },
+    "40061": {
+      "name": "Adobe AEM (SSPR, SHA-256 with Salt)",
+      "category": "Imported/Haiti"
+    },
+    "40062": {
+      "name": "NetIQ SSPR (SHA-512 with Salt)",
+      "category": "Imported/Haiti"
+    },
+    "40063": {
+      "name": "Adobe AEM (SSPR, SHA-512 with Salt)",
+      "category": "Imported/Haiti"
+    },
+    "40064": {
+      "name": "NetIQ SSPR (PBKDF2WithHmacSHA1)",
+      "category": "Imported/Haiti"
+    },
+    "40065": {
+      "name": "NetIQ SSPR (PBKDF2WithHmacSHA256)",
+      "category": "Imported/Haiti"
+    },
+    "40066": {
+      "name": "NetIQ SSPR (PBKDF2WithHmacSHA512)",
+      "category": "Imported/Haiti"
+    },
+    "40068": {
+      "name": "sha512(sha512_bin($pass).$salt)",
+      "category": "Imported/Haiti"
+    },
+    "40069": {
+      "name": "CubeCart",
+      "category": "Imported/Haiti"
+    },
+    "40075": {
+      "name": "Citrix Netscaler (PBKDF2-HMAC-SHA256)",
+      "category": "Imported/Haiti"
+    },
+    "40077": {
+      "name": "sha224(sha1($pass))",
+      "category": "Imported/Haiti"
+    },
+    "40176": {
+      "name": "Tiger-192 (4 rounds)",
+      "category": "Imported/Haiti"
+    },
+    "44400": {
+      "name": "Jenkins lookup8",
+      "category": "Imported/Haiti"
+    },
+    "44800": {
+      "name": "bcrypt file encryption (.bfe)",
+      "category": "Imported/Haiti"
     }
   },
   "signatures": [
@@ -3428,12 +3623,14 @@
     {
       "kind": "Regex",
       "match": "^\\$gpg\\$\\*1\\*348\\*1024\\*[A-Fa-f0-9]+$",
-      "mode": 17010
+      "mode": 17010,
+      "john_format": "gpg"
     },
     {
       "kind": "Regex",
       "match": "^\\$gpg\\$\\*1\\*668\\*2048\\*[A-Fa-f0-9]+$",
-      "mode": 17020
+      "mode": 17020,
+      "john_format": "gpg"
     },
     {
       "kind": "Regex",
@@ -3736,7 +3933,8 @@
     {
       "kind": "Regex",
       "match": "^\\$pdf\\$1\\*3\\*",
-      "mode": 10510
+      "mode": 10510,
+      "john_format": "pdf"
     },
     {
       "kind": "Regex",
@@ -4140,7 +4338,8 @@
     {
       "kind": "Prefix",
       "match": "$ansible$",
-      "mode": 16900
+      "mode": 16900,
+      "john_format": "ansible"
     },
     {
       "kind": "Prefix",
@@ -4408,7 +4607,8 @@
     {
       "kind": "Prefix",
       "match": "$sntp-ms$",
-      "mode": 31300
+      "mode": 31300,
+      "john_format": "timeroast"
     },
     {
       "kind": "Prefix",
@@ -5554,7 +5754,8 @@
     {
       "kind": "Regex",
       "match": "^https://hashcat\\.net/misc/example_hashes/hashcat_luks_testfiles\\.7z$",
-      "mode": 14600
+      "mode": 14600,
+      "john_format": "luks"
     },
     {
       "kind": "Regex",
@@ -6972,6 +7173,909 @@
       "match": "^\\$BLAKE2\\$[a-f0-9]{64}:.+$",
       "mode": 34820,
       "name": "BLAKE2-256($salt.$pass) (blake2b)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$encfs\\$\\d{3}\\*\\d{1,10}\\*\\d\\*\\d{1,2}\\*[a-f0-9]{2,80}\\*\\d{2}\\*[a-f0-9]{72,104}$",
+      "mode": 2200,
+      "name": "EncFS (AES)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "encfs"
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{16}:[a-f0-9]{16}$",
+      "mode": 14300,
+      "name": "3DES (2 key)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[^=]{1,128}=[a-z0-9+/_-]{1368}--[a-f0-9]{64}$",
+      "mode": 16501,
+      "name": "Perl Mojolicious session cookie (HMAC-SHA256, >= v9.19)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$gpg\\$\\*1\\*\\d{3,4}\\*\\d{3,4}\\*[a-f0-9]{256,3072}\\*3\\*254\\*8\\*(?:7|9)\\*16\\*[a-f0-9]{32}\\*\\d{1,8}\\*[a-f0-9]{16}$",
+      "mode": 17030,
+      "name": "GPG (AES-128/AES-256 (SHA-256($pass)))",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "gpg"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$gpg\\$\\*1\\*\\d{3,4}\\*\\d{3,4}\\*[a-f0-9]{256,3072}\\*(?:1|3)\\*254\\*2\\*3\\*(?:8|16)\\*[a-f0-9]{16,32}\\*\\d{1,8}\\*[a-f0-9]{16}$",
+      "mode": 17040,
+      "name": "GPG (CAST5 (SHA-1($pass)))",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "gpg"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$gpg\\$\\*1\\*\\d{2,4}\\*\\d{2,4}\\*[a-f0-9]{50,3072}\\*1\\*254\\*2\\*7\\*12\\*[a-f0-9]{24}\\*\\d{1,9}\\*[a-f0-9]{16}$",
+      "mode": 17050,
+      "name": "GPG (AES-OCB-128 (SHA-1($pass)))",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{64}:[a-z0-9+/=]*$",
+      "mode": 20712,
+      "name": "RSA Security Analytics / NetWitness (sha256)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^2[a-f0-9]{136}$",
+      "mode": 22200,
+      "name": "Citrix Netscaler (SHA512)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$bcve\\$4\\$[a-f0-9]{2}\\$[a-f0-9]{48}\\$[a-f0-9]{192}$",
+      "mode": 24000,
+      "name": "BestCrypt v4 Volume Encryption",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-z0-9]{8}$",
+      "mode": 24901,
+      "name": "Besder Authentication MD5",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29511,
+      "name": "LUKS v1 (SHA-1 + AES)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29512,
+      "name": "LUKS v1 (SHA-1 + Serpent)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29513,
+      "name": "LUKS v1 (SHA-1 + Twofish)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29514,
+      "name": "LUKS v1 (SHA-1 + Blowfish)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29521,
+      "name": "LUKS v1 (SHA-256 + AES)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29522,
+      "name": "LUKS v1 (SHA-256 + Serpent)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29523,
+      "name": "LUKS v1 (SHA-256 + Twofish)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29524,
+      "name": "LUKS v1 (SHA-256 + Blowfish)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29531,
+      "name": "LUKS v1 (SHA-512 + AES)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29532,
+      "name": "LUKS v1 (SHA-512 + Serpent)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29533,
+      "name": "LUKS v1 (SHA-512 + Twofish)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29534,
+      "name": "LUKS v1 (SHA-512 + Blowfish)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29541,
+      "name": "LUKS v1 (RIPEMD-160 + AES)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29542,
+      "name": "LUKS v1 (RIPEMD-160 + Serpent)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$1\\$(?:(?:sha1|sha256|sha512)\\$(?:aes|serpent|twofish|blowfish)|ripemd160\\$(?:aes|serpent|twofish))\\$[a-z0-9:-]{9,16}\\$(?:128|256|512)\\$\\d{1,10}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 29543,
+      "name": "LUKS v1 (RIPEMD-160 + Twofish)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-z0-9]{26,34}$",
+      "mode": 30902,
+      "name": "Bitcoin raw private key (P2PKH), uncompressed",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^bc1[a-z0-9]{39}$",
+      "mode": 30904,
+      "name": "Bitcoin raw private key (P2WPKH, Bech32), uncompressed",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^S:\"Config Passphrase\"=02:[a-f0-9]{96,224}$",
+      "mode": 31400,
+      "name": "SecureCRT MasterPassphrase v2",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^(([^\\\\:*?\"<>|\\n]+:)|(M\\$.+#))?[a-f0-9]{32}(:[^\\\\\\/:*?\"<>|\\n]+)?$",
+      "mode": 31500,
+      "name": "Domain Cached Credentials (DCC), MS Cache (NT)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^([^\\\\:*?\"<>|\\n]+:)?(\\$DCC2\\$(\\d+#)?[^\\\\:*?\"<>|\\n]*#)?[a-f0-9]{32}$",
+      "mode": 31600,
+      "name": "Domain Cached Credentials 2 (DCC2), MS Cache 2, (NT)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$mobilekeychain\\$[^\\$]{0,255}\\$[a-f0-9]{64}\\$[a-f0-9]{64}\\$\\d{1,10}\\$[a-f0-9]{24,32}\\$[a-f0-9]{16,4096}\\$[a-f0-9]{32}$",
+      "mode": 31800,
+      "name": "1Password (Mobile Keychain) (1Password 8)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{32}:[^:]+:[^:]+$",
+      "mode": 32300,
+      "name": "Empire CMS (Admin password)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$dogechain\\$0\\*\\d{1,10}\\*[a-z0-9=+\\/]{320}\\*[a-z0-9=+\\/]{24}$",
+      "mode": 32500,
+      "name": "Dogechain.info Wallet",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$kgb\\$[a-f0-9]{16}\\$[a-f0-9]{40}$",
+      "mode": 32700,
+      "name": "Kremlin Encrypt 3.0 w/NewDES",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$rc4\\$40\\$\\d{1,3}\\$[a-f0-9]{2,128}\\$\\d+\\$[a-f0-9]{2,16}$",
+      "mode": 33500,
+      "name": "RC4 40-bit DropN",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$rc4\\$72\\$\\d{1,3}\\$[a-f0-9]{2,128}\\$\\d+\\$[a-f0-9]{2,16}$",
+      "mode": 33501,
+      "name": "RC4 72-bit DropN",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$rc4\\$104\\$\\d{1,3}\\$[a-f0-9]{2,128}\\$\\d+\\$[a-f0-9]{2,16}$",
+      "mode": 33502,
+      "name": "RC4 104-bit DropN",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$luks\\$2\\$argon2i\\$sha256\\$aes\\$[a-z0-9-]{9,16}\\$(?:128|256|512)\\$m=\\d{3,12},t=\\d{1,3},p=\\d{1,3}\\$[a-f0-9]{64}\\$(?:[a-f0-9]{1000}){128,512}\\$[a-f0-9]{1024}$",
+      "mode": 34100,
+      "name": "LUKS v2 (argon2id + SHA-256 + AES)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^(?:.+:)?\\$keepass\\$\\*4\\*\\d+\\*c9d9f39a\\*0\\*0\\*0\\*[a-f0-9]{64}\\*[a-f0-9]{64}\\*[a-f0-9]+\\*[a-f0-9]{64}$",
+      "mode": 34301,
+      "name": "KeePass 2 (KDBX 4) / AES-Twofish-ChaCha20 256 enc. / AES-KDF / without keyfile",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "keepass"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$wp\\$2[abxy]\\$\\d{2}\\$[a-z0-9\\/.=]{53}$",
+      "mode": 35500,
+      "name": "Wordpress bcrypt(hmac-sha384($pass))",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$gost12512hash\\$(?:rounds=\\d+\\$)?[a-z0-9\\/.=]{0,16}\\$[a-z0-9\\/.=]{86}$",
+      "mode": 35600,
+      "name": "gost12512crypt [$gost12512hash$] (Unix)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "streebog512crypt"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$y\\$[.\\/a-z0-9]+\\$[.\\/a-z0-9]{0,86}\\$[.\\/a-z0-9]{43}$",
+      "mode": 36100,
+      "name": "yescrypt",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$gy\\$[.\\/a-z0-9]+\\$[.\\/a-z0-9]{0,86}\\$[.\\/a-z0-9]{43}$",
+      "mode": 36200,
+      "name": "gost-yescrypt",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$7\\$[.\\/\\\\a-z0-9]{11,97}\\$[.\\/a-z0-9]{43}$",
+      "mode": 36300,
+      "name": "scrypt Crypt",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "scrypt"
+    },
+    {
+      "kind": "Regex",
+      "match": "^(?:.+:)?\\$sshng\\$6\\$\\d{2}\\$[a-f0-9]{32}\\$\\d{1,8}\\$[a-f0-9]{64,65536}\\$\\d{1,8}\\$\\d{1,8}$",
+      "mode": 36800,
+      "name": "OpenSSH private key (RSA/DSA/EC + Bcrypt PBKDF + AES-256-CTR)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "ssh"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$14\\$[a-z0-9\\/.=]{1,6}\\$[a-z0-9\\/.=]{14}\\$[a-z0-9\\/.=]{43}$",
+      "mode": 38200,
+      "name": "Cisco-IOS $14$ (MD5 (Type 5) + scrypt, Convoluted)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{16}:[a-f0-9]{16}$",
+      "mode": 39500,
+      "name": "xxHash64",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{8}:[a-f0-9]{8}$",
+      "mode": 39600,
+      "name": "xxHash32",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$h\\$6\\$[^$]{1,256}\\$[a-z0-9\\/+=]{88}$",
+      "mode": 40002,
+      "name": "Huawei / H3C / HPE Comware $h$6$",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "h3c"
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{56}(?::.+)?$",
+      "mode": 40009,
+      "name": "sha224($pass.$salt)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "dynamic_52"
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{56}(?::.+)?$",
+      "mode": 40010,
+      "name": "sha224($salt.$pass)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "dynamic_51"
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{128}$",
+      "mode": 40012,
+      "name": "Cisco-ISE Hashed Password (SHA256)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^{ssha256}\\d{2}\\$[a-z0-9$\\/.]{60}$",
+      "mode": 40015,
+      "name": "AIX (ssha256)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "aix-ssha256"
+    },
+    {
+      "kind": "Regex",
+      "match": "^{ssha512}\\d{2}\\$[a-z0-9\\/.=]{16,48}\\$[a-z0-9\\/.=]{86}$",
+      "mode": 40016,
+      "name": "AIX (ssha512)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "aix-ssha512"
+    },
+    {
+      "kind": "Regex",
+      "match": "^{ssha1}\\d{2}\\$[a-z0-9$\\/.]{44}$",
+      "mode": 40017,
+      "name": "AIX (ssha1)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "aix-ssha1"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$ml\\$\\d{1,6}\\$[a-f0-9]{64}\\$[a-f0-9]{128,256}$",
+      "mode": 40018,
+      "name": "macOS v10.8+ (PBKDF2-HMAC-SHA512)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "pbkdf2-hmac-sha512"
+    },
+    {
+      "kind": "Regex",
+      "match": "^grub\\.pbkdf2\\.sha512\\.\\d{1,6}\\.[a-f0-9]{128,2048}\\.[a-f0-9]{128}$",
+      "mode": 40019,
+      "name": "GRUB 2 (PBKDF2-HMAC-SHA512)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "pbkdf2-hmac-sha512"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$S\\$[a-z0-9\\/.=]{52}$",
+      "mode": 40020,
+      "name": "Drupal > v7.x",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "drupal7"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$8\\$[a-z0-9\\/.=]{14}\\$[a-z0-9\\/.=]{43}$",
+      "mode": 40021,
+      "name": "Cisco Type 8 (PBKDF2-SHA256)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "pbkdf2-hmac-sha256"
+    },
+    {
+      "kind": "Regex",
+      "match": "^(\\$django\\$\\*1\\*)?pbkdf2_sha256\\$\\d+\\$[a-z0-9]+\\$[a-z0-9\\/+=]{44}$",
+      "mode": 40022,
+      "name": "Django (PBKDF2-HMAC-SHA256)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "django"
+    },
+    {
+      "kind": "Regex",
+      "match": "^{x-issha,\\s\\d{1,6}}[a-z0-9\\/+=]{32,49}$",
+      "mode": 40023,
+      "name": "SAP CODVN H (PWDSALTEDHASH) iSSHA-1",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "saph"
+    },
+    {
+      "kind": "Regex",
+      "match": "^sha256:\\d{1,6}:(?=[^:]+:)(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===)):(?=[^:]{16,256})(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===))$",
+      "mode": 40024,
+      "name": "PBKDF2-HMAC-SHA256",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^{PBKDF2_SHA256}[a-z0-9/+]+$",
+      "mode": 40025,
+      "name": "RedHat 389-DS LDAP (PBKDF2-HMAC-SHA256)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{32}:.{56}$",
+      "mode": 40026,
+      "name": "PrestaShop",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^md5:\\d{1,6}:(?=[^:]+:)(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===)):(?=[^:]{16,256})(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===))$",
+      "mode": 40031,
+      "name": "PBKDF2-HMAC-MD5",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^sha1:\\d{1,6}:(?=[^:]+:)(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===)):(?=[^:]{16,256})(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===))$",
+      "mode": 40032,
+      "name": "PBKDF2-HMAC-SHA1",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^{PKCS5S2}[a-z0-9\\/+]{64}$",
+      "mode": 40033,
+      "name": "Atlassian (PBKDF2-HMAC-SHA1)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "pbkdf2-hmac-sha1"
+    },
+    {
+      "kind": "Regex",
+      "match": "^sha512:\\d{1,6}:(?=[^:]+:)(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===)):(?=[^:]{16,256})(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===))$",
+      "mode": 40034,
+      "name": "PBKDF2-HMAC-SHA512",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$shiro1\\$SHA-512\\$\\d+\\$[a-z0-9=+\\/]{0,345}\\$[a-z0-9=+\\/]{88}$",
+      "mode": 40035,
+      "name": "Apache Shiro 1 SHA-512",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^v1;PPH1_MD4,[a-f0-9]{20},\\d{1,6},[a-f0-9]{64};?$",
+      "mode": 40037,
+      "name": "AzureAD (MS-AzureSync) PBKDF2-HMAC-SHA256",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "azuread"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$sha1\\$\\d+\\$[a-z0-9\\/.=]{0,64}\\$[a-z0-9\\/.=]{28}$",
+      "mode": 40038,
+      "name": "SHA-1 Crypt (Juniper/NetBSD)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "sha1crypt"
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-z0-9=+\\/]{80}$",
+      "mode": 40040,
+      "name": "Blockchain, My Wallet, Second Password (SHA256)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^@S(?:,\\d+)?@[a-z0-9+/=]{64,100}@[a-z0-9+/=]{16,60}$",
+      "mode": 40041,
+      "name": "QNX 7 /etc/shadow (SHA512)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$pbkdf2-sha512\\$\\d+\\$[a-z0-9\\/.=]+\\$[a-z0-9\\/.=]{86}$",
+      "mode": 40042,
+      "name": "Python passlib (PBKDF2-HMAC-SHA512)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$pbkdf2-sha256\\$\\d{1,6}\\$[a-z0-9\\/.=]+\\$[a-z0-9\\/.=]{43}$",
+      "mode": 40043,
+      "name": "Python passlib (PBKDF2-HMAC-SHA256)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$pbkdf2\\$\\d{1,6}\\$[a-z0-9\\/.=]+\\$[a-z0-9\\/.=]{27}$",
+      "mode": 40044,
+      "name": "Python passlib (PBKDF2-HMAC-SHA1)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{64}(:.+)?$",
+      "mode": 40046,
+      "name": "sha256($salt.sha256($pass))",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "dynamic_66"
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{64}(:.+)?$",
+      "mode": 40047,
+      "name": "sha256(sha256($pass.$salt))",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{64}(:.+)?$",
+      "mode": 40049,
+      "name": "sha256($salt.sha256_raw($pass))",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^pbkdf2\\(\\d{1,8},20,sha512\\)\\$.{0,256}\\$[a-f0-9]{40}$",
+      "mode": 40050,
+      "name": "Web2py (PBKDF2-HMAC-SHA512)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{32}:[a-f0-9]{1,64}$",
+      "mode": 40051,
+      "name": "Simpla CMS - md5($salt.$pass.md5($pass))",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$xmpp-scram\\$\\d\\$\\d{1,8}\\$\\d{1,8}\\$[a-f0-9]{0,512}\\$[a-f0-9]{40}$",
+      "mode": 40052,
+      "name": "XMPP SCRAM PBKDF2-SHA1",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "xmpp-scram"
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$mongodb-scram\\$\\*\\d\\*(?=[^*]{0,88}\\*)(?:[a-z0-9+\\/]{4})*(?:|(?:[a-z0-9+\\/]{3}=)|(?:[a-z0-9+\\/]{2}==)|(?:[a-z0-9+\\/]{1}===))\\*\\d{1,7}\\*(?=[^*]{40}\\*)(?:[a-z0-9+\\/]{4})*(?:|(?:[a-z0-9+\\/]{3}=)|(?:[a-z0-9+\\/]{2}==)|(?:[a-z0-9+\\/]{1}===))\\*(?=[^*]{44})(?:[a-z0-9+\\/]{4})*(?:|(?:[a-z0-9+\\/]{3}=)|(?:[a-z0-9+\\/]{2}==)|(?:[a-z0-9+\\/]{1}===))$",
+      "mode": 40053,
+      "name": "MongoDB ServerKey SCRAM-SHA-256",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^SH2(?=.{60})(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===))$",
+      "mode": 40054,
+      "name": "FortiGate256 (FortiOS256)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "fortigate256"
+    },
+    {
+      "kind": "Regex",
+      "match": "^SCRAM-SHA-256\\$\\d{1,7}:(?=[^:$]{1,88}\\$)(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===))\\$(?=[^:]{44}:)(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===)):(?=[^:]{44})(?:[a-z0-9+/]{4})*(?:|(?:[a-z0-9+/]{3}=)|(?:[a-z0-9+/]{2}==)|(?:[a-z0-9+/]{1}===))$",
+      "mode": 40055,
+      "name": "PostgreSQL SCRAM-SHA-256",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-z0-9\\-_]+\\.[a-z0-9\\-_]{1,6}\\.[a-z0-9\\-_]{20,27}$",
+      "mode": 40056,
+      "name": "Flask Session Cookie ($salt.$salt.$pass)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$sspr\\$(?:0\\$100000\\$NONE\\$[a-f0-9]{32}|1\\$100000\\$NONE\\$[a-f0-9]{40})$",
+      "mode": 40057,
+      "name": "NetIQ SSPR (MD5)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$sspr\\$(?:0\\$100000\\$NONE\\$[a-f0-9]{32}|1\\$100000\\$NONE\\$[a-f0-9]{40})$",
+      "mode": 40058,
+      "name": "NetIQ SSPR (SHA1)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$sspr\\$2\\$100000\\$[a-z0-9./=]{32}\\$[a-f0-9]{40}$",
+      "mode": 40059,
+      "name": "NetIQ SSPR (SHA-1 with Salt)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$sspr\\$3\\$100000\\$[a-z0-9./=]{32}\\$[a-f0-9]{64}$",
+      "mode": 40060,
+      "name": "NetIQ SSPR (SHA-256 with Salt)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$sspr\\$3\\$1000\\$[a-f0-9]{16}\\$[a-f0-9]{64}$",
+      "mode": 40061,
+      "name": "Adobe AEM (SSPR, SHA-256 with Salt)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$sspr\\$4\\$100000\\$[a-z0-9./=]{32}\\$[a-f0-9]{128}$",
+      "mode": 40062,
+      "name": "NetIQ SSPR (SHA-512 with Salt)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$sspr\\$4\\$1000\\$[a-f0-9]{16}\\$[a-f0-9]{128}$",
+      "mode": 40063,
+      "name": "Adobe AEM (SSPR, SHA-512 with Salt)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$pbkdf2-hmac-sha1\\$100000\\$[a-f0-9]{64}\\$[a-f0-9]{40}$",
+      "mode": 40064,
+      "name": "NetIQ SSPR (PBKDF2WithHmacSHA1)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$pbkdf2-sha256\\$\\d{1,6}\\$[a-z0-9\\/.=]+\\$[a-z0-9\\/.=]{43}$",
+      "mode": 40065,
+      "name": "NetIQ SSPR (PBKDF2WithHmacSHA256)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$pbkdf2-hmac-sha512\\$\\d{1,6}\\.[a-f0-9]+\\.[a-f0-9]+$",
+      "mode": 40066,
+      "name": "NetIQ SSPR (PBKDF2WithHmacSHA512)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{128}(:.+)?$",
+      "mode": 40067,
+      "name": "sha512(sha512($pass).$salt)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "dynamic_85"
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{128}(:.+)?$",
+      "mode": 40068,
+      "name": "sha512(sha512_bin($pass).$salt)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{128}(:.+)?$",
+      "mode": 40069,
+      "name": "CubeCart",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{32}(?::.+)?$",
+      "mode": 40071,
+      "name": "md5($salt.md5($pass).$salt)",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "dynamic_14"
+    },
+    {
+      "kind": "Regex",
+      "match": "^5[a-f0-9]{128}$",
+      "mode": 40075,
+      "name": "Citrix Netscaler (PBKDF2-HMAC-SHA256)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{56}(?::.+)?$",
+      "mode": 40076,
+      "name": "sha224(sha224($pass))",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "dynamic_53"
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{56}(?::.+)?$",
+      "mode": 40077,
+      "name": "sha224(sha1($pass))",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^{x-isSHA512,\\s\\d{1,6}}[a-z0-9\\/+=]+$",
+      "mode": 40078,
+      "name": "SAP CODVN H (PWDSALTEDHASH) iSSHA-512",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "saph"
+    },
+    {
+      "kind": "Regex",
+      "match": "^{x-isSHA256,\\s\\d{1,6}}[a-z0-9\\/+=]+$",
+      "mode": 40081,
+      "name": "SAP CODVN H (PWDSALTEDHASH) iSSHA-256",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "saph"
+    },
+    {
+      "kind": "Regex",
+      "match": "^{x-isSHA384,\\s\\d{1,6}}[a-z0-9\\/+=]+$",
+      "mode": 40082,
+      "name": "SAP CODVN H (PWDSALTEDHASH) iSSHA-384",
+      "category": "Imported/Haiti",
+      "verified": false,
+      "john_format": "saph"
+    },
+    {
+      "kind": "Regex",
+      "match": "^(?:\\$tiger\\$)?[a-f0-9]{48}$",
+      "mode": 40176,
+      "name": "Tiger-192 (4 rounds)",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^[a-f0-9]{16}:[a-f0-9]{16}$",
+      "mode": 44400,
+      "name": "Jenkins lookup8",
+      "category": "Imported/Haiti",
+      "verified": false
+    },
+    {
+      "kind": "Regex",
+      "match": "^\\$bfe\\$\\d\\$\\d\\$[a-f0-9]{32}$",
+      "mode": 44800,
+      "name": "bcrypt file encryption (.bfe)",
       "category": "Imported/Haiti",
       "verified": false
     }
